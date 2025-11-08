@@ -39,6 +39,8 @@ dependencies:
   firebase_auth: ^6.1.1
   cloud_firestore: ^6.0.3
   provider: ^6.1.5+1
+  intl: ^0.20.2
+  google_fonts: ^6.3.2
 
 dev_dependencies:
   flutter_test:
@@ -66,24 +68,12 @@ flutter:
   assets:
   - assets/images/
 
-  # 1. Add this new section at the end of the file
 flutter_native_splash:
-  
-  # 2. Set the background color of your splash screen
-  color: "#FFFFFF" # This is white
-  
-  # 3. Point to your splash logo file
-  image: assets/images/splash_logo.png 
-
-  # 4. Configuration for the Android splash screen
+  color: "#FFFFFF"
+  image: assets/images/splash_logo.png
   android_12:
     color: "#FFFFFF"
     image: assets/images/splash_logo.png
-  
-  # 5. Configuration for the web splash screen
-
- # Web: only supports `true` (boolean), no image/color override
-
   web: true
   # To add custom assets to your application, add an assets section, like this:
 

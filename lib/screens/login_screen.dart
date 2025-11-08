@@ -37,6 +37,7 @@ class _LoginScreenState extends State<LoginScreen> {
         email: _emailController.text.trim(),
         password: _passwordController.text.trim(),
       );
+      print('Login successful');
       // Successful sign in: do NOT perform explicit navigation here.
       // `AuthWrapper` listens to `FirebaseAuth.instance.authStateChanges()`
       // and will automatically rebuild to show the `HomeScreen` when
